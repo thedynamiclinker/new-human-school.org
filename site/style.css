@@ -52,3 +52,23 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
   .hero img { grid-row: 1; }
   .project-list article, .project-list a { grid-template-columns: minmax(0, 1fr); }
 }
+
+.school-hero { grid-template-columns: minmax(0, 1fr) minmax(11rem, 19rem); }
+.school-line { margin-bottom: .75rem; font-weight: 650; color: var(--accent); }
+.school-hero blockquote {
+  max-width: 28ch;
+  margin: 1.1rem 0 0;
+  font: 400 clamp(1.6rem, 3.2vw, 2.7rem)/1.04 "Instrument Serif", Georgia, serif;
+}
+.school-hero .feature-cover img {
+  width: 100%;
+  border-radius: .2rem;
+  box-shadow: .55rem .8rem 1.5rem #374e3d38;
+}
+.book-actions { display: flex; gap: .7rem 1.1rem; flex-wrap: wrap; align-items: center; margin-top: 1.3rem; }
+.book-actions a:first-child { background: var(--accent); color: white; padding: .57rem .8rem; border-radius: .22rem; }
+
+@media (max-width: 34rem) {
+  .school-hero { grid-template-columns: minmax(0, 1fr); }
+  .feature-cover { width: min(62vw, 14rem); margin-top: .65rem; }
+}
