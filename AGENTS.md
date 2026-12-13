@@ -8,6 +8,9 @@ and 35 (printed pages 2 and 31). Render with `pdftoppm` and encode as WebP.
 
 ## Homepage
 
+Use `https://thedynamiclinker.com/` for navigation between Root Enterprise
+organization sites. Keep direct links to books, downloads, and project sources.
+
 Lead with Burn Math Class. Give A Taste of Cun, The Alphabet, The Big LD
 Dict, and Heisig a preview from the work and a link to follow it. Keep the
 “Shower Shoes” heading at `#projects`, with enough room to read the
