@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Start with Burn Math Class, or start with an ox and a house. Follow them into the alphabet.">
+  <meta name="description" content="Burn Math Class, Sumerian signs, the alphabet, The Big LD Dict, and character practice from New Human School.">
+  <link rel="canonical" href="https://new-human-school.org/">
   <link rel="icon" href="mark.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=burn-math-class">
+  <link rel="stylesheet" href="style.css?v=school-shelf">
   <title>New Human School</title>
 </head>
-<body>
+<body class="school-home">
   <a href="#main" class="skip-link">Skip to content</a>
   <header class="masthead">
     <nav class="shell masthead-inner" aria-label="Main">
@@ -27,27 +28,96 @@
         <div class="book-actions">
           <a href="https://www.amazon.com/dp/0465053734">Get the book ↗</a>
           <a href="https://www.hachettebookgroup.com/titles/jason-wilkes/burn-math-class/9780465053735/?lens=basic-books">Basic Books ↗</a>
+          <a href="#projects">On the shelf ↓</a>
         </div>
       </div>
       <a class="feature-cover" href="https://www.hachettebookgroup.com/titles/jason-wilkes/burn-math-class/9780465053735/?lens=basic-books">
         <img src="https://thedynamiclinker.com/assets/burn-math-class.jpg" alt="Burn Math Class by Jason Wilkes" width="421" height="639" fetchpriority="high">
       </a>
     </section>
-    <section aria-labelledby="projects">
+
+    <section class="school-shelf" aria-labelledby="projects">
       <h2 id="projects">On the shelf</h2>
-      <ul class="project-list" role="list">
-          <li><a href="https://github.com/new-human-school/the-alphabet"><h3>The Alphabet</h3><p>Don’t Finish the Pyramids. From Egyptian signs to Cyrillic.</p></a></li>
-          <li><a href="a-taste-of-cun/"><h3>A Taste of Cun</h3><p>Remembering Sumerian introduces 500 cuneiform signs and written words.</p></a></li>
-          <li><a href="https://github.com/new-human-school/the-big-ld-dict"><h3>The Big LD Dict</h3><p>A dictionary and seven linked reading editions.</p></a></li>
-          <li><a href="https://github.com/new-human-school/heisig"><h3>Heisig</h3><p>Flashcards for Heisig’s Chinese characters and Japanese kanji.</p></a></li>
-      </ul>
-    </section>
-    <aside class="archive-note">
-          <figure>
-            <img src="images/shower-shoes-black-transparent.png" width="1609" height="977" loading="lazy" alt="Hand-drawn translation from Chinese to English. 少兒書, pronounced Shào'ér shū, translates to Children's Books.">
-            <figcaption>少兒書 · Children’s books</figcaption>
+      <div class="project-grid">
+        <article class="school-project" id="cun" aria-labelledby="cun-title">
+          <figure class="school-preview cun-preview">
+            <img src="a-taste-of-cun/pages/cover.webp" alt="Remembering Sumerian cover" width="1008" height="1440" loading="lazy">
+            <img src="a-taste-of-cun/pages/palace.webp" alt="Inside page showing how house and big make palace, and how tablet and write make scribe" width="1008" height="1440" loading="lazy">
           </figure>
-        </aside>
+          <div class="project-copy">
+            <h3 id="cun-title">A Taste of Cun</h3>
+            <p class="project-subtitle">Remembering Sumerian</p>
+            <p>Learn the signs one wedge at a time. Practice writing five hundred Sumerian signs and words from memory.</p>
+            <div class="project-actions">
+              <a href="a-taste-of-cun/#samples-title">Look inside</a>
+              <a href="https://github.com/new-human-school/a-taste-of-cun">Book source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="school-project" id="the-alphabet" aria-labelledby="alphabet-title">
+          <figure class="school-preview page-preview alphabet-preview">
+            <img src="images/alphabet-families.webp" alt="The book compares the ox head, house, throw-stick, and door across five scripts." width="760" height="440" loading="lazy">
+          </figure>
+          <div class="project-copy">
+            <h3 id="alphabet-title">The Alphabet</h3>
+            <p class="project-subtitle">Don’t Finish the Pyramids</p>
+            <p>A rude little history of letters. Follow an ox head and a house through the family of scripts, from Egyptian signs to Cyrillic.</p>
+            <div class="project-actions">
+              <a href="https://github.com/new-human-school/the-alphabet/blob/master/dst/the-alphabet-lite.pdf">Read the book (PDF)</a>
+              <a href="https://github.com/new-human-school/the-alphabet">Book source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="school-project" id="the-big-ld-dict" aria-labelledby="dict-title">
+          <figure class="school-preview page-preview dict-preview">
+            <img src="images/dictionary-entries.webp" alt="Entries for letter, sky, teach, and check in the New Human School edition of The Big LD Dict." width="760" height="460" loading="lazy">
+          </figure>
+          <div class="project-copy">
+            <h3 id="dict-title">The Big LD Dict</h3>
+            <p>A dictionary from The Book of Users, with seven linked reading editions across language, science, and computing.</p>
+            <div class="project-actions">
+              <a href="reading/new-human-school-dictionary.pdf">Read the School edition (PDF)</a>
+              <a href="https://github.com/new-human-school/the-big-ld-dict#linked-dictionary-books">Explore the seven editions</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="school-project" id="heisig" aria-labelledby="heisig-title">
+          <div class="school-preview heisig-preview" role="group" aria-label="Heisig sample cards">
+            <div class="practice-deck">
+              <details>
+                <summary><span class="practice-sign" lang="ja">日</span><span class="practice-prompt">Keyword</span></summary>
+                <p class="practice-answer">day</p>
+              </details>
+              <details>
+                <summary><span class="practice-sign" lang="ja">月</span><span class="practice-prompt">Keyword</span></summary>
+                <p class="practice-answer">month</p>
+              </details>
+              <details>
+                <summary><span class="practice-sign" lang="ja">明</span><span class="practice-prompt">Keyword</span></summary>
+                <p class="practice-answer">bright</p>
+              </details>
+            </div>
+          </div>
+          <div class="project-copy">
+            <h3 id="heisig-title">Heisig</h3>
+            <p>Practice the keywords for traditional and simplified Chinese characters and Japanese kanji. Open a card above to check your recall.</p>
+            <div class="project-actions">
+              <a href="https://github.com/new-human-school/heisig">Get the flashcard tool</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="archive-note">
+      <figure>
+        <img src="images/shower-shoes-black-transparent.png" width="1609" height="977" loading="lazy" alt="Hand-drawn translation from Chinese to English.">
+        <figcaption><span lang="zh-Hant">少兒書</span> · Children’s books</figcaption>
+      </figure>
+    </aside>
   </main>
   <footer class="shell site-footer" id="repositories">
     <a href="https://github.com/new-human-school">Projects on GitHub</a>

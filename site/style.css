@@ -34,13 +34,6 @@ h1 { font-size: clamp(3.75rem, 9vw, 8rem); letter-spacing: -.03em; text-wrap: ba
 h2 { font-size: clamp(2.2rem, 4.5vw, 4rem); }
 h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .intro { max-width: 52ch; margin-top: 1.2rem; font-size: clamp(1.03rem, 1.7vw, 1.3rem); }
-.project-list { padding: 0; margin: 1.1rem 0 0; list-style: none; border-top: 2px solid var(--accent); }
-.project-list li { border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, var(--page)); }
-.project-list article, .project-list a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: baseline; gap: .65rem 1.5rem; padding: 1.2rem .25rem; }
-.project-list a { text-decoration: none; }
-.project-list a:hover { background: color-mix(in srgb, var(--accent) 8%, var(--page)); }
-.project-list a h3 { text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px; }
-.project-list p { max-width: 50ch; }
 .project-extra, .archive-note { margin-top: clamp(2rem, 5vw, 4.5rem); }
 .archive-note { font-style: italic; max-width: 40rem; }
 .screens { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); align-items: start; gap: .75rem; margin-block: 1rem; }
@@ -50,7 +43,6 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 @media (max-width: 34rem) {
   .hero { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
   .hero img { grid-row: 1; }
-  .project-list article, .project-list a { grid-template-columns: minmax(0, 1fr); }
 }
 
 .school-hero { grid-template-columns: minmax(0, 1fr) minmax(11rem, 19rem); }
@@ -86,4 +78,192 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 .book-release p + p { margin-top: .45rem; }
 @media (max-width: 38rem) {
   .sample-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@font-face {
+  font-family: "School Han";
+  src: url("fonts/root-han.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+65E5, U+660E, U+6708;
+}
+
+.school-home {
+  --shelf-paper: #fffdf4;
+  --shelf-rule: #c2c4b1;
+  --shelf-ink: #4f5548;
+  background: radial-gradient(ellipse at 85% 6rem, #e2e8d4, transparent 42rem), var(--page);
+}
+
+.school-home .school-hero {
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  padding-block: clamp(2.5rem, 5.65vw, 5.5rem);
+}
+
+.school-home .feature-cover {
+  display: grid;
+  place-items: center;
+  padding: clamp(1.12rem, 3vw, 2.7rem);
+  border: 1px solid #aeb29f;
+  border-radius: .42rem;
+  background: linear-gradient(145deg, #e6e9d9, #cbd4be);
+}
+
+.school-home .feature-cover img { inline-size: min(100%, 15.5rem); }
+
+.school-shelf {
+  padding-block-start: clamp(1.4rem, 3vw, 2.4rem);
+  border-block-start: 1px solid var(--shelf-rule);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.8rem);
+  margin-block-start: clamp(1.1rem, 2.5vw, 2rem);
+}
+
+.school-project {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-inline-size: 0;
+  overflow: clip;
+  border: 1px solid var(--shelf-rule);
+  border-radius: .5rem;
+  background: var(--shelf-paper);
+  box-shadow: 0 .25rem .75rem #2232250c;
+}
+
+.school-preview {
+  container-type: inline-size;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  aspect-ratio: 1.78;
+  padding: clamp(.7rem, 2vw, 1.5rem);
+  border-block-end: 1px solid var(--shelf-rule);
+}
+
+.cun-preview {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: end;
+  gap: clamp(.55rem, 2vw, 1.4rem);
+  background: #e2d5bc;
+}
+
+.cun-preview img {
+  inline-size: auto;
+  max-block-size: min(48cqw, 14.8rem);
+  border-radius: .12rem;
+  box-shadow: .17rem .24rem .5rem #382b2735;
+}
+
+.cun-preview img + img { justify-self: start; }
+
+.alphabet-preview { background: #d9e3d0; }
+.dict-preview { background: #e2dad0; }
+
+.page-preview img {
+  inline-size: 100%;
+  max-block-size: min(49cqw, 16rem);
+  object-fit: contain;
+  filter: drop-shadow(0 .2rem .28rem #382b2726);
+}
+
+.heisig-preview { background: #d5ddd7; }
+
+.practice-deck {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(.35rem, 1.4vw, .9rem);
+  inline-size: min(100%, 26rem);
+}
+
+.practice-deck details {
+  border: 1px solid #9caea2;
+  border-radius: .35rem;
+  background: var(--shelf-paper);
+  text-align: center;
+}
+
+.practice-deck summary {
+  display: grid;
+  min-block-size: clamp(4.6rem, 10vw, 7.6rem);
+  justify-items: center;
+  align-content: center;
+  gap: .35rem;
+  padding: .4rem;
+  color: var(--accent);
+  list-style: none;
+  cursor: pointer;
+}
+
+.practice-deck summary::-webkit-details-marker { display: none; }
+.practice-deck summary:hover { background: #ebeee0; }
+.practice-deck summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.practice-sign {
+  font: clamp(1.95rem, 4vw, 3.15rem) / 1 "School Han", "Noto Sans CJK JP", sans-serif;
+}
+
+.practice-prompt {
+  font-size: clamp(.72rem, 1vw, .85rem);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.practice-answer {
+  padding: .35rem .2rem;
+  border-block-start: 1px solid #9caea2;
+  font-size: .94rem;
+  font-weight: 650;
+}
+
+.project-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .6rem;
+  padding: clamp(1rem, 2.6vw, 1.8rem);
+}
+
+.project-copy h3 { font-size: clamp(2rem, 3.3vw, 3.15rem); }
+.project-copy p { max-inline-size: 52ch; color: var(--shelf-ink); }
+.project-copy .project-subtitle { color: var(--accent); font-weight: 650; }
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+  align-items: center;
+  margin-block-start: auto;
+  padding-block-start: .4rem;
+  color: var(--accent);
+  font-size: .91rem;
+  font-weight: 650;
+}
+
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+}
+
+.project-actions a:hover { text-decoration-thickness: .13em; }
+
+.school-home .archive-note {
+  inline-size: min(100%, 15rem);
+  margin-inline: auto;
+  color: var(--shelf-ink);
+  text-align: center;
+}
+
+@media (max-width: 46rem) {
+  .project-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 37rem) {
+  .school-home .school-hero { grid-template-columns: minmax(0, 1fr); }
+  .school-home .feature-cover { inline-size: min(76vw, 15rem); }
 }
