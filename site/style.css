@@ -51,10 +51,9 @@ h1 { font-size: clamp(3.75rem, 9vw, 8rem); letter-spacing: -.03em; text-wrap: ba
 h2 { font-size: clamp(2.2rem, 4.5vw, 4rem); }
 h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .intro { max-width: 52ch; margin-top: 1.2rem; font-size: clamp(1.03rem, 1.7vw, 1.3rem); }
-.project-extra, .archive-note { margin-top: clamp(2rem, 5vw, 4.5rem); }
-.archive-note { font-style: italic; max-width: 40rem; }
+.project-extra { margin-top: clamp(2rem, 5vw, 4.5rem); }
 .screens { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); align-items: start; gap: .75rem; margin-block: 1rem; }
-.screens img, .archive-note img { border-radius: .25rem; }
+.screens img { border-radius: .25rem; }
 figcaption { margin-top: .5rem; font-size: .89rem; }
 .site-footer { margin-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--accent); color: var(--accent); }
 @media (max-width: 34rem) {
@@ -130,6 +129,20 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 .school-shelf {
   padding-block-start: clamp(1.4rem, 3vw, 2.4rem);
   border-block-start: 1px solid var(--shelf-rule);
+}
+
+.shelf-heading {
+  display: flex;
+  align-items: center;
+  gap: clamp(.9rem, 2.5vw, 1.9rem);
+}
+
+.shelf-heading figcaption { margin: 0; }
+.shelf-heading h2 { scroll-margin-top: 2rem; text-wrap: balance; }
+.shelf-heading img { inline-size: clamp(7rem, 14vw, 12rem); }
+
+@media (max-width: 34rem) {
+  .shelf-heading { flex-direction: column; align-items: flex-start; gap: .55rem; }
 }
 
 .project-grid {
@@ -268,13 +281,6 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 }
 
 .project-actions a:hover { text-decoration-thickness: .13em; }
-
-.school-home .archive-note {
-  inline-size: min(100%, 15rem);
-  margin-inline: auto;
-  color: var(--shelf-ink);
-  text-align: center;
-}
 
 @media (max-width: 46rem) {
   .project-grid { grid-template-columns: minmax(0, 1fr); }
