@@ -12,6 +12,9 @@ Lead with Burn Math Class. Give A Taste of Cun, The Alphabet, The Big LD
 Dict, and Heisig a preview from the work and a link to follow it. Keep
 the shelf at `#projects`.
 
+- Show the organization mark prominently in the homepage masthead. Keep
+  `site/assets/organization-mark.png` identical to `site/assets/organizations/new-human-school.png`
+  in the `thedynamiclinker.com` checkout.
 - Reuse the published Cun cover and palace lesson on the shelf.
 - `site/images/alphabet-families.webp` shows the first four comparison
   rows on page 86 (PDF page 89) of `dst/the-alphabet-lite.pdf` in

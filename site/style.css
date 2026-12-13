@@ -26,6 +26,23 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .masthead { color: white; background: var(--accent); }
 .masthead-inner, .site-footer { display: flex; gap: .65rem 1.3rem; flex-wrap: wrap; justify-content: space-between; align-items: center; padding-block: .95rem; }
 .masthead a { font-size: .9rem; }
+.school-home .masthead-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  padding-block: .65rem;
+}
+.school-home .masthead-inner > a:last-child { justify-self: end; text-align: end; }
+.school-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(.65rem, 1.3vw, 1rem);
+  font: 400 clamp(1.55rem, 2.5vw, 2.3rem)/1.05 "Instrument Serif", Georgia, serif;
+}
+.school-brand img { width: clamp(3.65rem, 6.7vw, 5.5rem); flex: none; border-radius: .3rem; }
+@media (max-width: 39rem) {
+  .school-home .masthead-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .school-brand { grid-column: 1 / -1; grid-row: 1; justify-self: center; }
+}
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(1rem, 4vw, 4rem); padding-block: clamp(2.75rem, 8vw, 7.5rem); }
 .hero img { width: clamp(3.75rem, 18vw, 13rem); border-radius: .35rem; }
 h1, h2, h3, p, figure { margin: 0; }
