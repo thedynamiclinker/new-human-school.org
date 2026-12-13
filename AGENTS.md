@@ -9,9 +9,9 @@ and 35 (printed pages 2 and 31). Render with `pdftoppm` and encode as WebP.
 ## Homepage
 
 Lead with Burn Math Class. Give A Taste of Cun, The Alphabet, The Big LD
-Dict, and Heisig a preview from the work and a link to follow it. Keep
-the “少兒書 · Children’s books” heading at `#projects`, with the
-hand-lettered artwork from `site/images/shower-shoes-black-transparent.png`.
+Dict, and Heisig a preview from the work and a link to follow it. Keep the
+“Shower Shoes” heading at `#projects`, with enough room to read the
+hand-lettered 少兒書 artwork in `site/images/shower-shoes-black-transparent.png`.
 
 - Show the organization mark prominently in the homepage masthead. Keep
   `site/assets/organization-mark.png` identical to `site/assets/organizations/new-human-school.png`
