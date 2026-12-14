@@ -15,6 +15,7 @@ Lead with Burn Math Class. Give A Taste of Cun, The Alphabet, The Big LD
 Dict, and Heisig a preview from the work and a link to follow it. Keep the
 “Shower Shoes” heading at `#projects`, with enough room to read the
 hand-lettered 少兒書 artwork in `site/images/shower-shoes-black-transparent.png`.
+Use the authored `shower-shoes-white-transparent.png` version for 月.
 
 - Show the organization mark prominently in the homepage masthead. Keep
   `site/assets/organization-mark.png` identical to `site/assets/organizations/new-human-school.png`

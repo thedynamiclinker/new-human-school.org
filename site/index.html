@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root-theme>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Burn Math Class, Sumerian signs, the alphabet, The Big LD Dict, and character practice from New Human School.">
   <link rel="canonical" href="https://new-human-school.org/">
   <link rel="icon" href="mark.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=shower-shoes">
+  <script src="/assets/root-theme/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/root-theme/theme.css?v=1">
+  <link rel="stylesheet" href="style.css?v=root-theme">
   <title>New Human School</title>
 </head>
 <body class="school-home">
@@ -18,6 +20,7 @@
         <img src="assets/organization-mark.png" width="460" height="460" alt="">
         <span>New Human School</span>
       </strong>
+      <button class="appearance-toggle" id="appearance-toggle" type="button" hidden></button>
     </nav>
   </header>
   <main class="shell" id="main">
@@ -41,7 +44,8 @@
     <section class="school-shelf" aria-labelledby="projects">
       <figure class="shelf-heading">
         <figcaption><h2 id="projects">Shower Shoes</h2></figcaption>
-        <img src="images/shower-shoes-black-transparent.png" width="1609" height="977" loading="lazy" alt="Hand-lettered Chinese–English dictionary entry. 少兒書 (shǎo’ér shū) means Children’s Books.">
+        <img class="shelf-lettering" src="images/shower-shoes-black-transparent.png" width="1609" height="977" loading="lazy" alt="Hand-lettered Chinese–English dictionary entry. 少兒書 (shǎo’ér shū) means Children’s Books.">
+        <img class="shelf-lettering-light" src="images/shower-shoes-white-transparent.png" width="1609" height="977" loading="lazy" alt="Hand-lettered Chinese–English dictionary entry. 少兒書 (shǎo’ér shū) means Children’s Books.">
       </figure>
       <div class="project-grid">
         <article class="school-project" id="cun" aria-labelledby="cun-title">
